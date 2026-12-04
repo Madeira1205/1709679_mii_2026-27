@@ -7,8 +7,8 @@ int main()
     printf("\n 3 indica a tua comida:");
     printf("\n 0-SAIR\n");
     int op;
-    op=scanf("%c ,&op");
-    printf("\nop=%c" ,op);
+    op=getchar();
+    printf("\nop=%c\n" ,op);
     switch(op){
     case '1':
         printf("Escreve o teu clube:");
